@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -17,79 +16,61 @@
 html{scroll-behavior:smooth}
 body{background:var(--black);color:var(--white);font-family:'DM Sans',sans-serif;overflow-x:hidden;line-height:1.6}
 
-/* ── LOADER ── */
-#loader{position:fixed;inset:0;z-index:9999;background:var(–black);display:flex;align-items:center;justify-content:center;transition:opacity 0.5s ease,visibility 0.5s ease}
-#loader.hidden{opacity:0;visibility:hidden;pointer-events:none}
-.loader-text{font-family:‘Bebas Neue’,sans-serif;font-size:1.4rem;letter-spacing:0.25em;color:var(–green);text-shadow:0 0 20px rgba(57,255,20,0.5);animation:loaderPulse 0.8s ease-in-out infinite alternate}
-.loader-bar{position:absolute;bottom:0;left:0;height:2px;background:var(–green);box-shadow:0 0 10px var(–green);animation:loaderBar 1.2s ease forwards}
-@keyframes loaderPulse{from{opacity:0.4}to{opacity:1}}
-@keyframes loaderBar{from{width:0}to{width:100%}}
-
-/* ── NAV ── */
-nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:1.1rem 3rem;background:rgba(0,0,0,0.88);backdrop-filter:blur(20px);border-bottom:1px solid var(–border)}
-.nav-logo{font-family:‘Bebas Neue’,sans-serif;font-size:1.2rem;letter-spacing:0.15em;color:var(–green);text-decoration:none;text-shadow:0 0 16px rgba(57,255,20,0.4)}
+nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:1.1rem 3rem;background:rgba(0,0,0,0.88);backdrop-filter:blur(20px);border-bottom:1px solid var(--border)}
+.nav-logo{font-family:'Bebas Neue',sans-serif;font-size:1.2rem;letter-spacing:0.15em;color:var(--green);text-decoration:none;text-shadow:0 0 16px rgba(57,255,20,0.4)}
 .nav-links{display:flex;gap:2rem;list-style:none}
-.nav-links a{color:var(–dim2);text-decoration:none;font-size:0.78rem;letter-spacing:0.08em;text-transform:uppercase;font-weight:500;transition:color 0.2s}
-.nav-links a:hover,.nav-links a.active{color:var(–green);text-shadow:0 0 10px rgba(57,255,20,0.3)}
-.nav-cta{border:1px solid var(–green);color:var(–green);padding:0.48rem 1.2rem;border-radius:6px;font-size:0.78rem;font-weight:600;text-decoration:none;transition:all 0.3s}
-.nav-cta:hover{background:var(–green);color:var(–black);box-shadow:0 0 24px rgba(57,255,20,0.3)}
+.nav-links a{color:var(--dim2);text-decoration:none;font-size:0.78rem;letter-spacing:0.08em;text-transform:uppercase;font-weight:500;transition:color 0.2s}
+.nav-links a:hover,.nav-links a.active{color:var(--green);text-shadow:0 0 10px rgba(57,255,20,0.3)}
+.nav-cta{border:1px solid var(--green);color:var(--green);padding:0.48rem 1.2rem;border-radius:6px;font-size:0.78rem;font-weight:600;text-decoration:none;transition:all 0.3s}
+.nav-cta:hover{background:var(--green);color:var(--black);box-shadow:0 0 24px rgba(57,255,20,0.3)}
 
-/* ── HERO ── */
 #hero{min-height:100vh;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left;padding:8rem 2.5rem 5rem;position:relative;overflow:hidden}
 .hero-grid{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(57,255,20,0.09) 1px,transparent 1px),linear-gradient(90deg,rgba(57,255,20,0.09) 1px,transparent 1px);background-size:65px 65px}
 .hero-glow{position:absolute;width:900px;height:900px;border-radius:50%;filter:blur(180px);pointer-events:none;background:radial-gradient(circle,rgba(57,255,20,0.055),transparent 65%);top:50%;left:50%;transform:translate(-50%,-50%);animation:breathe 7s ease-in-out infinite}
 .hero-scanline{position:absolute;inset:0;pointer-events:none;z-index:1;background:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,0,0,0.08) 2px,rgba(0,0,0,0.08) 4px)}
 @keyframes breathe{0%,100%{opacity:0.5;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.08)}}
-
-.available-pill{display:inline-flex;align-items:center;gap:0.6rem;font-family:‘DM Mono’,monospace;font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;color:var(–green);margin-bottom:1.2rem;animation:fadeUp 0.8s ease both;position:relative;z-index:2}
-.available-ring{width:12px;height:12px;border-radius:50%;border:2px solid var(–green);position:relative;display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.available-ring::after{content:’’;position:absolute;width:12px;height:12px;border-radius:50%;background:var(–green);opacity:0.4;animation:ping 1.5s ease-out infinite}
-.available-ring-dot{width:5px;height:5px;border-radius:50%;background:var(–green);box-shadow:0 0 8px var(–green)}
+.available-pill{display:inline-flex;align-items:center;gap:0.6rem;font-family:'DM Mono',monospace;font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--green);margin-bottom:1.2rem;animation:fadeUp 0.8s ease both;position:relative;z-index:2}
+.available-ring{width:12px;height:12px;border-radius:50%;border:2px solid var(--green);position:relative;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.available-ring::after{content:'';position:absolute;width:12px;height:12px;border-radius:50%;background:var(--green);opacity:0.4;animation:ping 1.5s ease-out infinite}
+.available-ring-dot{width:5px;height:5px;border-radius:50%;background:var(--green);box-shadow:0 0 8px var(--green)}
 @keyframes ping{0%{transform:scale(1);opacity:0.4}100%{transform:scale(2.8);opacity:0}}
-
-.hero-title{font-family:‘Bebas Neue’,sans-serif;font-size:clamp(3rem,7vw,6.5rem);font-weight:400;line-height:0.95;letter-spacing:0.02em;margin-bottom:0.2rem;animation:fadeUp 0.8s 0.1s ease both;position:relative;z-index:2;width:100%}
-.hero-title .green{display:block;color:var(–green);font-size:clamp(4rem,10vw,9rem);line-height:0.9;text-align:center;text-shadow:0 0 50px rgba(57,255,20,0.55),0 0 100px rgba(57,255,20,0.2);letter-spacing:0.02em}
-.hero-sub{font-size:clamp(0.95rem,1.6vw,1.1rem);color:var(–dim2);max-width:500px;margin:0 0 2.5rem;font-weight:300;line-height:1.8;animation:fadeUp 0.8s 0.2s ease both;position:relative;z-index:2}
-.hero-sub strong{color:var(–white);font-weight:500}
+.hero-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(3rem,7vw,6.5rem);font-weight:400;line-height:0.95;letter-spacing:0.02em;margin-bottom:0.2rem;animation:fadeUp 0.8s 0.1s ease both;position:relative;z-index:2;width:100%}
+.hero-title .green{display:block;color:var(--green);font-size:clamp(4rem,10vw,9rem);line-height:0.9;text-align:center;text-shadow:0 0 50px rgba(57,255,20,0.55),0 0 100px rgba(57,255,20,0.2);letter-spacing:0.02em}
+.hero-sub{font-size:clamp(0.95rem,1.6vw,1.1rem);color:var(--dim2);max-width:500px;margin:0 0 2.5rem;font-weight:300;line-height:1.8;animation:fadeUp 0.8s 0.2s ease both;position:relative;z-index:2}
+.hero-sub strong{color:var(--white);font-weight:500}
 .hero-btns{display:flex;gap:1rem;justify-content:flex-start;flex-wrap:wrap;animation:fadeUp 0.8s 0.25s ease both;position:relative;z-index:2}
-
-.btn-green{display:inline-flex;align-items:center;gap:0.5rem;background:var(–green);color:var(–black);padding:0.9rem 2.2rem;border-radius:8px;font-weight:800;font-size:0.9rem;text-decoration:none;transition:all 0.3s;box-shadow:0 0 28px rgba(57,255,20,0.25);letter-spacing:0.02em;border:none;cursor:pointer;font-family:‘DM Sans’,sans-serif}
+.btn-green{display:inline-flex;align-items:center;gap:0.5rem;background:var(--green);color:var(--black);padding:0.9rem 2.2rem;border-radius:8px;font-weight:800;font-size:0.9rem;text-decoration:none;transition:all 0.3s;box-shadow:0 0 28px rgba(57,255,20,0.25);letter-spacing:0.02em;border:none;cursor:pointer;font-family:'DM Sans',sans-serif}
 .btn-green:hover{transform:translateY(-2px);box-shadow:0 0 55px rgba(57,255,20,0.45)}
-
 .handle-dropdown-wrap{position:relative;display:inline-block}
 #handleDropdown{display:none;position:absolute;top:calc(100% + 0.6rem);left:0;background:#0a0a0a;border:1px solid #1a1a1a;border-radius:10px;overflow:hidden;min-width:180px;z-index:50;box-shadow:0 0 30px rgba(57,255,20,0.12)}
-.handle-option{display:flex;align-items:center;gap:0.7rem;padding:0.8rem 1.2rem;color:var(–dim2);text-decoration:none;font-size:0.84rem;font-weight:500;transition:all 0.2s;border-bottom:1px solid var(–border)}
+.handle-option{display:flex;align-items:center;gap:0.7rem;padding:0.8rem 1.2rem;color:var(--dim2);text-decoration:none;font-size:0.84rem;font-weight:500;transition:all 0.2s;border-bottom:1px solid var(--border)}
 .handle-option:last-child{border-bottom:none}
-.handle-option:hover{color:var(–green);background:rgba(57,255,20,0.04)}
+.handle-option:hover{color:var(--green);background:rgba(57,255,20,0.04)}
 @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
 
-/* ── REVEAL ── */
 .reveal{opacity:0;transform:translateY(36px);transition:opacity 0.9s cubic-bezier(0.16,1,0.3,1),transform 0.9s cubic-bezier(0.16,1,0.3,1)}
 .reveal.active{opacity:1;transform:translateY(0)}
 .d1{transition-delay:0.1s}.d2{transition-delay:0.2s}.d3{transition-delay:0.3s}
 
-/* ── SECTION COMMON ── */
 .wrap{max-width:1080px;margin:0 auto;padding:7rem 2.5rem}
-.label{font-family:‘DM Mono’,monospace;font-size:0.65rem;letter-spacing:0.22em;text-transform:uppercase;color:var(–green);margin-bottom:0.9rem;display:flex;align-items:center;gap:0.6rem;text-shadow:0 0 8px rgba(57,255,20,0.3)}
-.label::before{content:’’;width:18px;height:1px;background:var(–green);display:block}
-.section-title{font-family:‘Bebas Neue’,sans-serif;font-size:clamp(2.5rem,5vw,4rem);font-weight:400;letter-spacing:0.02em;line-height:1;margin-bottom:0.8rem}
-.section-sub{color:var(–dim2);font-size:0.95rem;max-width:460px;font-weight:300;line-height:1.7;margin-bottom:3rem}
+.label{font-family:'DM Mono',monospace;font-size:0.65rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--green);margin-bottom:0.9rem;display:flex;align-items:center;gap:0.6rem;text-shadow:0 0 8px rgba(57,255,20,0.3)}
+.label::before{content:'';width:18px;height:1px;background:var(--green);display:block}
+.section-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.5rem,5vw,4rem);font-weight:400;letter-spacing:0.02em;line-height:1;margin-bottom:0.8rem}
+.section-sub{color:var(--dim2);font-size:0.95rem;max-width:460px;font-weight:300;line-height:1.7;margin-bottom:3rem}
 
-/* ── STATS ── */
-#stats{border-top:1px solid var(–border);background:var(–black2)}
-.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:3.5rem;border:1px solid var(–border);border-radius:16px;overflow:hidden}
-.stat-card{background:var(–black);padding:2.8rem 2rem;transition:background 0.3s;position:relative;overflow:hidden;cursor:default}
-.stat-card::after{content:’’;position:absolute;top:0;left:0;right:0;height:2px;background:var(–green);transform:scaleX(0);transform-origin:left;transition:transform 0.4s ease}
+#stats{border-top:1px solid var(--border);background:var(--black2)}
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:3.5rem;border:1px solid var(--border);border-radius:16px;overflow:hidden}
+.stat-card{background:var(--black);padding:2.8rem 2rem;transition:background 0.3s;position:relative;overflow:hidden;cursor:default}
+.stat-card::after{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--green);transform:scaleX(0);transform-origin:left;transition:transform 0.4s ease}
 .stat-card:hover{background:rgba(57,255,20,0.025)}
 .stat-card:hover::after{transform:scaleX(1)}
-.stat-num{font-family:‘Bebas Neue’,sans-serif;font-size:3.5rem;font-weight:400;letter-spacing:0.02em;line-height:1;color:var(–green);text-shadow:0 0 28px rgba(57,255,20,0.45);margin-bottom:0.5rem}
-.stat-label{font-weight:600;font-size:0.9rem;color:var(–white);margin-bottom:0.3rem}
-.stat-sub{color:var(–dim2);font-size:0.78rem;font-weight:300;line-height:1.5}
+.stat-num{font-family:'Bebas Neue',sans-serif;font-size:3.5rem;font-weight:400;letter-spacing:0.02em;line-height:1;color:var(--green);text-shadow:0 0 28px rgba(57,255,20,0.45);margin-bottom:0.5rem}
+.stat-label{font-weight:600;font-size:0.9rem;color:var(--white);margin-bottom:0.3rem}
+.stat-sub{color:var(--dim2);font-size:0.78rem;font-weight:300;line-height:1.5}
 
-/* ── BRANDS ── */
-#brands{border-top:1px solid var(–border);background:var(–black)}
+#brands{border-top:1px solid var(--border);background:var(--black)}
 .brands-outer{overflow:hidden;position:relative;margin-top:3rem;padding:2rem 1.5rem;background:#39FF14;border-radius:14px}
-.brands-outer::before,.brands-outer::after{content:’’;position:absolute;top:0;bottom:0;width:12vw;z-index:2;pointer-events:none}
+.brands-outer::before,.brands-outer::after{content:'';position:absolute;top:0;bottom:0;width:12vw;z-index:2;pointer-events:none}
 .brands-outer::before{left:0;background:linear-gradient(to right,#000 0%,#000 5%,#39FF14 22%)}
 .brands-outer::after{right:0;background:linear-gradient(to left,#000 0%,#000 5%,#39FF14 22%)}
 .brands-track{display:flex;gap:4rem;width:max-content;animation:scroll 52s linear infinite;align-items:center;padding:1rem 0}
@@ -99,87 +80,65 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 .brand-logo:hover{transform:scale(1.12);filter:drop-shadow(0 0 10px rgba(57,255,20,0.5))}
 .founder-pic{height:72px;width:72px;border-radius:50%;object-fit:cover;transition:all 0.3s;cursor:pointer;border:2px solid #000}
 .founder-pic:hover{transform:scale(1.12);filter:drop-shadow(0 0 10px rgba(57,255,20,0.4))}
-.brand-pill{height:44px;display:inline-flex;align-items:center;padding:0 1.1rem;border:1px solid var(–border);border-radius:8px;font-family:‘Bebas Neue’,sans-serif;font-size:0.85rem;letter-spacing:0.08em;color:var(–dim2);background:var(–black2);white-space:nowrap;transition:all 0.3s}
-.brand-pill:hover{color:var(–green);border-color:var(–green-border)}
+.brand-pill{height:44px;display:inline-flex;align-items:center;padding:0 1.1rem;border:1px solid var(--border);border-radius:8px;font-family:'Bebas Neue',sans-serif;font-size:0.85rem;letter-spacing:0.08em;color:var(--dim2);background:var(--black2);white-space:nowrap;transition:all 0.3s}
+.brand-pill:hover{color:var(--green);border-color:var(--green-border)}
 
-/* ── STACKING CARDS ── */
-#proof{border-top:1px solid var(–border)}
+#proof{border-top:1px solid var(--border)}
 .proof-header{max-width:1080px;margin:0 auto;padding:7rem 2.5rem 4rem}
 .stack-wrap{max-width:1080px;margin:0 auto;padding:0 2.5rem 25vh}
-.stack-card{position:sticky;border-radius:18px;padding:3.5rem;margin-bottom:1.5rem;height:56vh;display:flex;flex-direction:column;justify-content:center;background:#000000;border:1px solid #1a1a1a;transition:border-color 0.3s,box-shadow 0.3s;overflow:hidden}
-.stack-card:nth-child(1){top:10vh;z-index:1}
-.stack-card:nth-child(2){top:12vh;z-index:2}
-.stack-card:nth-child(3){top:14vh;z-index:3}
-.stack-card:nth-child(4){top:16vh;z-index:4}
-.stack-card:nth-child(5){top:18vh;z-index:5}
-.stack-card:nth-child(6){top:20vh;z-index:6}
-.stack-card:nth-child(7){top:22vh;z-index:7}
-.stack-card:nth-child(8){top:24vh;z-index:8}
-.stack-card::before{content:’’;position:absolute;top:0;left:0;right:0;height:2px;background:var(–green);transform:scaleX(0);transform-origin:left;transition:transform 0.4s ease;box-shadow:0 0 12px rgba(57,255,20,0.6)}
+.stack-card{position:sticky;border-radius:18px;padding:3.5rem;margin-bottom:1.5rem;height:56vh;display:flex;flex-direction:column;justify-content:center;background:#000;border:1px solid #1a1a1a;transition:border-color 0.3s,box-shadow 0.3s;overflow:hidden}
+.stack-card:nth-child(1){top:10vh;z-index:1}.stack-card:nth-child(2){top:12vh;z-index:2}
+.stack-card:nth-child(3){top:14vh;z-index:3}.stack-card:nth-child(4){top:16vh;z-index:4}
+.stack-card:nth-child(5){top:18vh;z-index:5}.stack-card:nth-child(6){top:20vh;z-index:6}
+.stack-card:nth-child(7){top:22vh;z-index:7}.stack-card:nth-child(8){top:24vh;z-index:8}
+.stack-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--green);transform:scaleX(0);transform-origin:left;transition:transform 0.4s ease;box-shadow:0 0 12px rgba(57,255,20,0.6)}
 .stack-card:hover{border-color:rgba(57,255,20,0.2);box-shadow:0 0 60px rgba(57,255,20,0.06)}
 .stack-card:hover::before{transform:scaleX(1)}
-.card-tag{font-family:‘DM Mono’,monospace;font-size:0.62rem;letter-spacing:0.16em;text-transform:uppercase;color:var(–green);margin-bottom:1.2rem;display:block;opacity:0.8}
-.card-title{font-family:‘Bebas Neue’,sans-serif;font-size:clamp(2.5rem,5vw,3.8rem);font-weight:400;letter-spacing:0.02em;margin-bottom:0.5rem;color:var(–white)}
-.card-role{font-size:0.82rem;color:var(–green);font-weight:500;margin-bottom:1rem;opacity:0.75}
-.card-desc{color:var(–dim2);font-size:0.93rem;max-width:600px;line-height:1.75;font-weight:300}
+.card-tag{font-family:'DM Mono',monospace;font-size:0.62rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--green);margin-bottom:1.2rem;display:block;opacity:0.8}
+.card-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.5rem,5vw,3.8rem);font-weight:400;letter-spacing:0.02em;margin-bottom:0.5rem;color:var(--white)}
+.card-role{font-size:0.82rem;color:var(--green);font-weight:500;margin-bottom:1rem;opacity:0.75}
+.card-desc{color:var(--dim2);font-size:0.93rem;max-width:600px;line-height:1.75;font-weight:300}
 
-/* ── TOOLS ── */
-#tools{border-top:1px solid var(–border)}
+#tools{border-top:1px solid var(--border)}
 .tools-categories{display:flex;flex-direction:column;gap:2rem;margin-top:2.5rem}
-.tool-cat-label{font-family:‘DM Mono’,monospace;font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(–green);margin-bottom:0.8rem;opacity:0.7}
+.tool-cat-label{font-family:'DM Mono',monospace;font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--green);margin-bottom:0.8rem;opacity:0.7}
 .tools-grid{display:flex;flex-wrap:wrap;gap:0.7rem}
-.tool-chip{display:inline-flex;align-items:center;gap:0.6rem;border:1px solid var(–border);color:var(–dim2);padding:0.6rem 1.2rem;border-radius:8px;font-family:‘DM Mono’,monospace;font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;background:var(–black2);transition:all 0.3s;cursor:default}
-.tool-chip:hover{border-color:var(–green-border);color:var(–green);box-shadow:0 0 16px rgba(57,255,20,0.08);background:rgba(57,255,20,0.04)}
-.tool-dot{width:4px;height:4px;border-radius:50%;background:var(–green);opacity:0.6}
+.tool-chip{display:inline-flex;align-items:center;gap:0.6rem;border:1px solid var(--border);color:var(--dim2);padding:0.6rem 1.2rem;border-radius:8px;font-family:'DM Mono',monospace;font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;background:var(--black2);transition:all 0.3s;cursor:default}
+.tool-chip:hover{border-color:var(--green-border);color:var(--green);box-shadow:0 0 16px rgba(57,255,20,0.08);background:rgba(57,255,20,0.04)}
+.tool-dot{width:4px;height:4px;border-radius:50%;background:var(--green);opacity:0.6}
 
-/* ── SKILLS ── */
-#skills{border-top:1px solid var(–border);background:var(–black2)}
+#skills{border-top:1px solid var(--border);background:var(--black2)}
 .skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;margin-top:3rem}
-.skill-card{background:var(–black);border:1px solid var(–border);border-radius:12px;padding:2rem;transition:all 0.3s}
-.skill-card:hover{border-color:var(–green-border);box-shadow:0 0 28px rgba(57,255,20,0.05)}
+.skill-card{background:var(--black);border:1px solid var(--border);border-radius:12px;padding:2rem;transition:all 0.3s}
+.skill-card:hover{border-color:var(--green-border);box-shadow:0 0 28px rgba(57,255,20,0.05)}
 .skill-icon{font-size:1.4rem;margin-bottom:0.8rem}
-.skill-name{font-family:‘Bebas Neue’,sans-serif;font-size:1.2rem;font-weight:400;letter-spacing:0.05em;color:var(–green);margin-bottom:0.8rem;text-shadow:0 0 8px rgba(57,255,20,0.2)}
+.skill-name{font-family:'Bebas Neue',sans-serif;font-size:1.2rem;font-weight:400;letter-spacing:0.05em;color:var(--green);margin-bottom:0.8rem;text-shadow:0 0 8px rgba(57,255,20,0.2)}
 .skill-tags{display:flex;flex-wrap:wrap;gap:0.4rem}
-.skill-tag{font-family:‘DM Mono’,monospace;font-size:0.62rem;letter-spacing:0.06em;text-transform:uppercase;color:var(–dim2);border:1px solid var(–border);padding:0.22rem 0.6rem;border-radius:4px;background:var(–black2)}
+.skill-tag{font-family:'DM Mono',monospace;font-size:0.62rem;letter-spacing:0.06em;text-transform:uppercase;color:var(--dim2);border:1px solid var(--border);padding:0.22rem 0.6rem;border-radius:4px;background:var(--black2)}
 
-/* ── CONTACT ── */
-#contact{border-top:1px solid var(–border);position:relative;overflow:hidden}
+#contact{border-top:1px solid var(--border);position:relative;overflow:hidden}
 .contact-glow{position:absolute;width:700px;height:700px;border-radius:50%;filter:blur(150px);pointer-events:none;background:radial-gradient(circle,rgba(57,255,20,0.04),transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%)}
 .contact-inner{max-width:640px;margin:0 auto;padding:9rem 2rem;text-align:center;position:relative;z-index:1}
-.contact-inner .section-title{margin-bottom:1.2rem}
-.contact-inner p{color:var(–dim2);font-size:0.95rem;max-width:380px;margin:0 auto 3rem;font-weight:300}
+.contact-inner p{color:var(--dim2);font-size:0.95rem;max-width:380px;margin:0 auto 3rem;font-weight:300}
 .contact-links{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
-.contact-link{display:flex;align-items:center;gap:0.6rem;border:1px solid var(–border);color:var(–white);padding:0.75rem 1.4rem;border-radius:8px;text-decoration:none;font-size:0.84rem;font-weight:500;transition:all 0.3s;background:var(–black2)}
-.contact-link:hover{border-color:var(–green);color:var(–green);box-shadow:0 0 18px rgba(57,255,20,0.1)}
+.contact-link{display:flex;align-items:center;gap:0.6rem;border:1px solid var(--border);color:var(--white);padding:0.75rem 1.4rem;border-radius:8px;text-decoration:none;font-size:0.84rem;font-weight:500;transition:all 0.3s;background:var(--black2)}
+.contact-link:hover{border-color:var(--green);color:var(--green);box-shadow:0 0 18px rgba(57,255,20,0.1)}
 
-/* ── FOOTER ── */
-footer{border-top:1px solid var(–border);padding:1.8rem 3rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
-footer p{color:var(–dim);font-size:0.78rem}
-.footer-brand{color:var(–green);font-family:‘Bebas Neue’,sans-serif;letter-spacing:0.1em;text-shadow:0 0 10px rgba(57,255,20,0.3)}
+footer{border-top:1px solid var(--border);padding:1.8rem 3rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+footer p{color:var(--dim);font-size:0.78rem}
+.footer-brand{color:var(--green);font-family:'Bebas Neue',sans-serif;letter-spacing:0.1em;text-shadow:0 0 10px rgba(57,255,20,0.3)}
 
 @media(max-width:768px){
-nav{padding:1rem 1.5rem}
-.nav-links{display:none}
-.stats-grid{grid-template-columns:1fr}
-.skills-grid{grid-template-columns:1fr}
-.wrap,.proof-header,.stack-wrap{padding-left:1.5rem;padding-right:1.5rem}
-.stack-card{height:auto;min-height:52vh;padding:2.5rem}
+  nav{padding:1rem 1.5rem}
+  .nav-links{display:none}
+  .stats-grid{grid-template-columns:1fr}
+  .skills-grid{grid-template-columns:1fr}
+  .wrap,.proof-header,.stack-wrap{padding-left:1.5rem;padding-right:1.5rem}
+  .stack-card{height:auto;min-height:52vh;padding:2.5rem}
 }
 </style>
-
 </head>
 <body>
-
-<!-- LOADER -->
-
-<div id="loader">
-  <div style="text-align:center">
-    <div class="loader-text">CHUKS</div>
-    <div class="loader-bar"></div>
-  </div>
-</div>
-
-<!-- NAV -->
 
 <nav>
   <a href="#hero" class="nav-logo">CHUKS</a>
@@ -193,8 +152,6 @@ nav{padding:1rem 1.5rem}
   </ul>
   <a href="https://calendly.com/web3favour/30min" target="_blank" class="nav-cta">Book a Call</a>
 </nav>
-
-<!-- HERO -->
 
 <section id="hero">
   <div class="hero-grid"></div>
@@ -210,7 +167,7 @@ nav{padding:1rem 1.5rem}
   </h1>
   <p class="hero-sub">
     <strong>BD · Copywriting · Content · Social</strong><br>
-    Web3-native operator with 2+ years building pipelines, growing communities, and closing deals.
+    Web3-native operator with 1+ years building pipelines, growing communities, and closing deals.
   </p>
   <div class="hero-btns">
     <div class="handle-dropdown-wrap">
@@ -236,15 +193,13 @@ nav{padding:1rem 1.5rem}
   </div>
 </section>
 
-<!-- STATS -->
-
 <section id="stats">
   <div class="wrap">
     <p class="label reveal">By The Numbers</p>
     <h2 class="section-title reveal d1">The Track Record.</h2>
     <div class="stats-grid">
       <div class="stat-card reveal d1">
-        <div class="stat-num">2+</div>
+        <div class="stat-num">1+</div>
         <div class="stat-label">Years in BD</div>
         <p class="stat-sub">Cold outreach, lead gen & deal closing across Web3, gaming & AI</p>
       </div>
@@ -261,8 +216,6 @@ nav{padding:1rem 1.5rem}
     </div>
   </div>
 </section>
-
-<!-- BRANDS -->
 
 <section id="brands">
   <div class="wrap" style="padding-bottom:2rem">
@@ -319,8 +272,6 @@ nav{padding:1rem 1.5rem}
     </div>
   </div>
 </section>
-
-<!-- PROOF OF WORK -->
 
 <section id="proof">
   <div class="proof-header">
@@ -379,8 +330,6 @@ nav{padding:1rem 1.5rem}
     </div>
   </div>
 </section>
-
-<!-- TOOLS -->
 
 <section id="tools">
   <div class="wrap">
@@ -443,8 +392,6 @@ nav{padding:1rem 1.5rem}
   </div>
 </section>
 
-<!-- SKILLS -->
-
 <section id="skills">
   <div class="wrap">
     <p class="label reveal">Core Skills</p>
@@ -487,8 +434,6 @@ nav{padding:1rem 1.5rem}
   </div>
 </section>
 
-<!-- CONTACT -->
-
 <section id="contact">
   <div class="contact-glow"></div>
   <div class="contact-inner">
@@ -526,10 +471,6 @@ nav{padding:1rem 1.5rem}
 </footer>
 
 <script>
-window.addEventListener('load', () => {
-  setTimeout(() => document.getElementById('loader').classList.add('hidden'), 1200);
-});
-
 document.querySelectorAll('.reveal').forEach(el => {
   new IntersectionObserver(entries => {
     if(entries[0].isIntersecting) el.classList.add('active');
@@ -591,6 +532,5 @@ function copyEmail() {
   });
 }
 </script>
-
 </body>
 </html>
